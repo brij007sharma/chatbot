@@ -20,12 +20,26 @@ HTML/CSS/JavaScript
 ## Architecture
 User → Frontend → WebSocket → FastAPI → OpenAI API → Response
 
-## How to Run
-1. Clone repository
-2. Create virtual environment
-3. Install dependencies
-4. Add OPENAI_API_KEY to .env
-5. Start FastAPI server
+1. Prerequisites
+   - Python version
+   - OpenAI API key
+
+2. Installation
+   git clone ...
+   cd real-time-ai-assistant
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+3. Environment Setup
+   Create .env
+   OPENAI_API_KEY=your_key_here
+
+4. Run
+   uvicorn main:app --reload
+
+5. Open
+   http://127.0.0.1:8000
 
 ## Project Challenges
 - Real-time bidirectional communication
