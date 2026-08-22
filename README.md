@@ -1,37 +1,40 @@
-# Real-Time AI Assistant
+# AI Assistant Chatbot
 
 ## Overview
-
-## Architecture
-
-Client
-   ↓
-WebSocket
-   ↓
-FastAPI
-   ↓
-OpenAI API
-   ↓
-Response
-   ↓
-WebSocket
-   ↓
-Client
+A real-time AI assistant built using Python, FastAPI,
+WebSockets and OpenAI API.
 
 ## Features
+- Real-time conversational interaction
+- WebSocket-based communication
+- OpenAI API integration
+- Asynchronous request handling
 
 ## Tech Stack
+Python
+FastAPI
+WebSockets
+OpenAI API
+HTML/CSS/JavaScript
 
-## How It Works
+## Architecture
+User → Frontend → WebSocket → FastAPI → OpenAI API → Response
 
-## Project Structure
+## How to Run
+1. Clone repository
+2. Create virtual environment
+3. Install dependencies
+4. Add OPENAI_API_KEY to .env
+5. Start FastAPI server
 
-## Installation
-
-## Environment Variables
-
-## Running the Application
-
-## Screenshots / Demo
+## Project Challenges
+- Real-time bidirectional communication
+- API integration
+- Async request handling
+- Environment variable management
 
 ## Future Improvements
+- Conversation persistence
+- Authentication
+- Streaming responses
+- Better error handling
